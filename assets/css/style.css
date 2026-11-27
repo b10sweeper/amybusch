@@ -126,7 +126,6 @@ a:hover { color: var(--ink); }
 .service p { margin: 0; }
 .cta { margin-top: 3rem; }
 
-
 /* Home: label + content rows */
 .row { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; padding-bottom: clamp(2rem, 5vw, 4rem); }
 .row .lede { margin: 0; }

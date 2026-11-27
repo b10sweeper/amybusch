@@ -126,6 +126,26 @@ a:hover { color: var(--ink); }
 .service p { margin: 0; }
 .cta { margin-top: 3rem; }
 
+
+/* Home: label + content rows */
+.row { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; padding-bottom: clamp(2rem, 5vw, 4rem); }
+.row .lede { margin: 0; }
+.label { margin: 0.6rem 0 0; font-family: var(--text); font-style: italic; font-weight: 400; font-size: 0.9rem; color: var(--grey); }
+.accent { color: var(--blue); }
+
+.start { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.start li { border-bottom: 1px solid #ddd; }
+.start a { display: grid; grid-template-columns: 2.5rem 1fr 8rem; align-items: baseline; padding: 1.25rem 0; color: var(--ink); text-decoration: none; }
+.start .num { font-style: italic; font-size: 0.8rem; color: var(--grey); }
+.start .piece-meta { text-align: left; font-size: 0.9rem; }
+.start a:hover .piece-title { color: var(--blue); }
+
+@media (max-width: 40rem) {
+  .row { grid-template-columns: 1fr; gap: 0.5rem; }
+  .start a { grid-template-columns: 2rem 1fr; }
+  .start .piece-meta { grid-column: 2; }
+}
+
 /* Footer */
 .site-footer { border-top: 4px solid var(--ink); padding: 2rem 0 3rem; font-size: 1rem; margin-top: 4rem; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }

@@ -124,6 +124,7 @@ a:hover { color: var(--ink); }
 /* Services */
 .service h2 { margin: 2rem 0 0.25rem; }
 .service p { margin: 0; }
+.cta { margin-top: 3rem; }
 
 /* Footer */
 .site-footer { border-top: 4px solid var(--ink); padding: 2rem 0 3rem; font-size: 1rem; margin-top: 4rem; }

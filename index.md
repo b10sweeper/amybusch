@@ -8,7 +8,8 @@ body_class: home
 </section>
 
 <section class="wrap selected">
-<h2 class="section-title">where to start</h2>
+  <p class="lede">marketing and communications leader with nearly 20 years of experience helping organizations tell clearer stories and grow their brands.</p>
+  <h2 class="section-title">where to start</h2>
   <ul class="pieces">
     <li><a href="/services/"><span class="piece-title">services</span><span class="piece-meta">what i do</span></a></li>
     <li><a href="/working/"><span class="piece-title">working together</span><span class="piece-meta">how we do it</span></a></li>

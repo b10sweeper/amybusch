@@ -14,5 +14,5 @@ body_class: home
 <li><a href="{{ p.url }}"><span class="piece-title">{{ p.title }}</span><span class="piece-meta">{{ p.outlet }}, {{ p.year }}</span></a></li>
 {% endfor %}
 </ul>
-<p class="more"><a href="{{ '/work/' | relative_url }}">See all work</a></p>
+<p class="more"><a href="{{ '/working/' | relative_url }}">See all work</a></p>
 </section>

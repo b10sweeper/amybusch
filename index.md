@@ -2,6 +2,11 @@
 layout: default
 body_class: home
 ---
+<section class="hero">
+<h1 class="hero-name">{{ site.title }}</h1>
+<p class="hero-tag">{{ site.description }}</p>
+</section>
+
 <section class="wrap selected">
   <div class="row">
     <p class="label">– about</p>

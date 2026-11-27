@@ -8,6 +8,7 @@ tell me about the problem you’re trying to solve, and let’s get to work.
 {: .lede}
 
 <p class="big-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+<p>&nbsp;</p>
 
 <p>A midwesterner through and through, I was born in Indiana, grew up in Iowa, and went to college in Missouri. I played soccer at Northwest Missouri State University while studying Journalism, and will never be over not having just one more year of eligibility.</p>
 

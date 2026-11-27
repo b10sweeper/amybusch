@@ -4,8 +4,8 @@ title: Services
 permalink: /services/
 ---
 <div class="wrap">
-  <h1>big picture thinking, tiny detail energy.</h1>
-  <p class="intro">good strategy doesn’t happen in silos – neither does good work. i connect the dots across brand, communications, marketing, content, and digital to help organizations make sense of complicated things.</p>
+<p class="lede">big picture thinking, tiny detail energy.</p>
+<p class="intro">good strategy doesn’t happen in silos – neither does good work. i connect the dots across brand, communications, marketing, content, and digital to help organizations make sense of complicated things.</p>
 
   <div class="services">
     <section class="service">

@@ -32,5 +32,9 @@ permalink: /services/
       <h2>advisory &amp; team support</h2>
       <p>sometimes you just need another good brain in the room. experienced strategic counsel, hands-on leadership, training and an outside perspective to help you and your team do your best work.</p>
     </section>
+    <div class="cta">
+    <p class="lede">tell me about the problem you’re trying to solve, and let’s get to work.</p>
+    <p><a href="mailto:goldenhourstrategy@gmail.com">goldenhourstrategy@gmail.com</a></p>
+  </div>
   </div>
 </div>

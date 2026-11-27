@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Working Together
-permalink: /working-together/
+permalink: /working/
 ---
 <div class="wrap prose" markdown="1">
 

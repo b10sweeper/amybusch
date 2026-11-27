@@ -17,3 +17,8 @@ bring your challenge, your messy thinking, your half-baked idea or your complete
 no big production. no unnecessary process. just good thinking that gets you somewhere.
 
 </div>
+
+ <div class="cta">
+    <p class="lede">tell me about the problem you’re trying to solve, and let’s get to work.</p>
+    <p><a href="mailto:goldenhourstrategy@gmail.com">goldenhourstrategy@gmail.com</a></p>
+  </div>

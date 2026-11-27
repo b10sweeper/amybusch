@@ -8,11 +8,9 @@ body_class: home
 </section>
 
 <section class="wrap selected">
-<h2 class="section-title">Selected writing</h2>
-<ul class="pieces">
-{% for p in site.data.work limit: 3 %}
-<li><a href="{{ p.url }}"><span class="piece-title">{{ p.title }}</span><span class="piece-meta">{{ p.outlet }}, {{ p.year }}</span></a></li>
-{% endfor %}
-</ul>
-<p class="more"><a href="{{ '/working/' | relative_url }}">See all work</a></p>
+<h2 class="section-title">where to start</h2>
+  <ul class="pieces">
+    <li><a href="/services/"><span class="piece-title">services</span><span class="piece-meta">what i do</span></a></li>
+    <li><a href="/working/"><span class="piece-title">working together</span><span class="piece-meta">how we do it</span></a></li>
+  </ul>
 </section>

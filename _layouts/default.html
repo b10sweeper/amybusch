@@ -42,8 +42,17 @@
 
   <footer class="site-footer">
     <div class="wrap">
+      <p class="footer-cta">let’s talk.</p>
       <a class="footer-mail" href="mailto:{{ site.email }}">{{ site.email }}</a>
-      <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}</p>
+      <div class="footer-bottom">
+        <nav aria-label="Footer">
+          <a href="{{ '/' | relative_url }}">home</a>
+          <a href="{{ '/services/' | relative_url }}">services</a>
+          <a href="{{ '/working/' | relative_url }}">working together</a>
+          <a href="{{ '/contact/' | relative_url }}">contact</a>
+        </nav>
+        <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}</p>
+      </div>
     </div>
   </footer>
 </body>

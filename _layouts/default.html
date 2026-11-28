@@ -15,7 +15,7 @@
   <header class="site-header">
     <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav aria-label="Main">
-      <a href="{{ '/services/' | relative_url }}"{% if page.url == '/service/' %} aria-current="page"{% endif %}>Services</a>
+      <a href="{{ '/services/' | relative_url }}"{% if page.url == '/services/' %} aria-current="page"{% endif %}>Services</a>
       <a href="{{ '/working/' | relative_url }}"{% if page.url == '/working/' %} aria-current="page"{% endif %}>Working Together</a>
       <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact</a>
     </nav>
@@ -23,9 +23,19 @@
 
   <main id="main">
     {% unless page.body_class == 'home' %}
+    {% if page.hero_label %}
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="label">{{ page.hero_label }}</p>
+        <h1 class="page-title">{{ page.title }}</h1>
+        {% if page.hero_tag %}<p class="page-tag">{{ page.hero_tag }}</p>{% endif %}
+      </div>
+    </section>
+    {% else %}
     <div class="wrap">
       <h1 class="page-title">{{ page.title }}</h1>
     </div>
+    {% endif %}
     {% endunless %}
     {{ content }}
   </main>

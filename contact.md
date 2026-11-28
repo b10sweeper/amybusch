@@ -9,8 +9,7 @@ hero_label: "– get in touch"
     <h2 class="label">– start here</h2>
     <div>
       <p class="lede">tell me about the problem you’re trying to solve, and let’s get to work.</p>
-      <p class="big-mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-    </div>
+      <p class="cta-links"><a class="button" href="mailto:{{ site.email }}">email me</a><a href="{{ '/working/' | relative_url }}">or see how we’d work together →</a></p>    </div>
   </div>
 
   <div class="row">

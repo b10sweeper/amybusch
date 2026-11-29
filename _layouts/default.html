@@ -58,5 +58,19 @@
       </div>
     </div>
   </footer>
+  <script>
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest && e.target.closest('a[href^="mailto:"]');
+      if (!link) return;
+      var isFooter = link.classList.contains('footer-mail');
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({
+          path: isFooter ? 'click-email-address' : 'click-email-me-button',
+          title: isFooter ? 'Footer email address' : 'Email me button',
+          event: true
+        });
+      }
+    });
+  </script>  
 </body>
 </html>

@@ -60,16 +60,19 @@
   </footer>
   <script>
     document.addEventListener('click', function (e) {
-      var link = e.target.closest && e.target.closest('a[href^="mailto:"]');
-      if (!link) return;
-      var isFooter = link.classList.contains('footer-mail');
-      if (window.goatcounter && window.goatcounter.count) {
-        window.goatcounter.count({
-          path: isFooter ? 'click-email-address' : 'click-email-me-button',
-          title: isFooter ? 'Footer email address' : 'Email me button',
-          event: true
-        });
+      var link = e.target.closest && e.target.closest('a[href^="mailto:"], a[href*="linkedin.com"]');
+      if (!link || !window.goatcounter || !window.goatcounter.count) return;
+
+      var event;
+      if (link.href.indexOf('linkedin.com') !== -1) {
+        event = { path: 'click-linkedin', title: 'LinkedIn link' };
+      } else if (link.classList.contains('footer-mail')) {
+        event = { path: 'click-email-address', title: 'Footer email address' };
+      } else {
+        event = { path: 'click-email-me-button', title: 'Email me button' };
       }
+      event.event = true;
+      window.goatcounter.count(event);
     });
   </script>  
 </body>

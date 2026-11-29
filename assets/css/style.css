@@ -171,6 +171,27 @@ a:hover { color: var(--ink); }
   .work li { grid-template-columns: 2rem 1fr; }
 }
 
+/* LinkedIn card (Contact) */
+.linkedin-card {
+  display: flex; align-items: center; gap: 1.25rem;
+  max-width: 36rem; padding: 1.5rem;
+  border: 2px solid var(--blue); border-radius: 1.25rem;
+  color: var(--ink); text-decoration: none;
+}
+.linkedin-card:hover { background: var(--blue); color: #fff; }
+.linkedin-card:hover .linkedin-text em { color: #fff; }
+.linkedin-card:hover .linkedin-icon { background: #fff; color: var(--blue); }
+.linkedin-icon {
+  flex: none; display: grid; place-items: center;
+  width: 3.5rem; height: 3.5rem; border-radius: 0.6rem;
+  background: var(--blue); color: #fff;
+  font-family: var(--display); font-weight: 800; font-size: 1.75rem; letter-spacing: -0.05em;
+}
+.linkedin-text { flex: 1; display: flex; flex-direction: column; gap: 0.25rem; }
+.linkedin-text strong { font-family: var(--display); font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; line-height: 1.15; }
+.linkedin-text em { font-size: 1rem; line-height: 1.35; color: var(--grey); }
+.linkedin-arrow { flex: none; font-family: var(--display); font-weight: 800; font-size: 1.75rem; }
+
 /* Footer */
 .site-footer { background: #14101c; color: #fff; padding: clamp(3rem, 8vw, 5rem) 0 2rem; font-size: 1rem; }
 .site-footer a { color: #d6b4ff; }

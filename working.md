@@ -3,6 +3,8 @@ layout: default
 title: Working Together
 permalink: /working/
 hero_label: "– how we do it"
+seo_title: "Ways to Work With Amy Busch | Audits, Projects, Advisory"
+description: "A focused audit or workshop, a project with a defined outcome, or ongoing counsel. Plus The Idea Shop, a working session to get unstuck."
 ---
 <div class="wrap selected">
   <div class="row">

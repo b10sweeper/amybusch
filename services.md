@@ -4,6 +4,8 @@ title: Services
 permalink: /services/
 hero_label: "– what i do"
 hero_tag: "big picture thinking, tiny detail energy."
+seo_title: "Brand, Messaging & Marketing Strategy Services | Amy Busch"
+description: "Brand and messaging, strategy and planning, content, websites, and advisory support from a marketing and communications strategist."
 ---
 <div class="wrap selected">
   <div class="row">

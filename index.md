@@ -1,6 +1,8 @@
 ---
 layout: default
 body_class: home
+seo_title: "Amy Busch | Marketing & Communications Strategist"
+description: "Marketing and communications leader with nearly 20 years of experience helping organizations tell clearer stories and grow their brands."
 ---
 <section class="hero">
 <h1 class="hero-name">{{ site.title }}</h1>

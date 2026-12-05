@@ -3,6 +3,8 @@ layout: default
 title: Contact
 permalink: /contact/
 hero_label: "– get in touch"
+seo_title: "Contact Amy Busch | Marketing & Communications Strategist"
+description: "Tell me about the problem you're trying to solve. Email Amy to talk brand, messaging, strategy, or marketing and communications support."
 ---
 <div class="wrap selected">
   <div class="row">
